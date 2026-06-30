@@ -15,6 +15,6 @@ public interface Repository {
 
 	public void deletar(int id);
 
-	public void listarPorNome(String Nome);
+	public void listarPorNome(String nome);
 
 }

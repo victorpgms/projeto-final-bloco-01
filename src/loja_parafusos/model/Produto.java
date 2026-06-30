@@ -34,6 +34,7 @@ public abstract class Produto {
 		System.out.println("Tipo: " + tipo);
 		System.out.println("Quantidade: " + this.quantidade);
 		System.out.printf("Preço: R$ %.2f\n", this.preco);
+
 	}
 	
 	//GET E SET
